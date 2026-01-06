@@ -1,0 +1,5 @@
+{
+  "name": "SVG to JPG Converter",
+  "description": "An easy-to-use tool to convert single or multiple SVG files into high-quality and low-quality JPG images. Features batch processing and downloads results in a convenient ZIP archive.",
+  "requestFramePermissions": []
+}
